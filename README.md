@@ -15,11 +15,12 @@ Schools/Universities/Workforce
 Cybersecurity/Tech Companies
 
 Why ML:
--Understand patterns in collected data
--Data is numerical + lots of features
--There’s no set formula to detect phishing, it needs to be learned from patterns
+
+- Understand patterns in collected data
+- Data is numerical + lots of features
+- There’s no set formula to detect phishing, it needs to be learned from patterns
 
 Model ideas (Supervised classification):
--Neural network
--Random forest
 
+- Neural network
+- Random forest
